@@ -35,4 +35,7 @@ public class AttackSkillDTO {
     public void setSkillEffect(String skillEffect) {
         this.skillEffect = skillEffect;
     }
+
+
+
 }

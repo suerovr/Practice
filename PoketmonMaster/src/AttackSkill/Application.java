@@ -15,11 +15,10 @@ public class Application {
 
         List<AttackSkillDTO> skillList = new ArrayList<>();
 
-        
-
-;        //스킬 list에 추가
-        AttackSkillDex skillDex = new AttackSkillDex();
-            skillDex.addSkill(skillList);
+        skillList.add(skill0);
+        skillList.add(skill1);
+        skillList.add(skill2);
+        skillList.add(skill3);
 
 
 
